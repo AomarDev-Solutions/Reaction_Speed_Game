@@ -1,0 +1,27 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f8fafc;
+  display: flex;
+  height: 100vh;
+  justify-content: center;
+  align-items: center;
+}
+
+.game-container {
+  background: #fff;
+  padding: 20px 40px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+  width: 400px;
+}
+
+#box {
+  width: 80px;
+  height: 80px;
+  background: #007bff;
+  margin: 20px auto;
+  display: none;
+  cursor: pointer;
+  border-radius: 8px;
+}
